@@ -1,0 +1,31 @@
+.logo-bar{
+    background-color: black;
+}
+.navbar{
+    background-color: yellowgreen;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100px;
+    width: 100%;
+}
+.navbar a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    margin: 0 15px;
+    padding: 10px 20px;
+}
+.navbar ul{
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+    font: 10px;
+    font-size: small;
+    justify-content: space-evenly;
+    list-style: none;
+    align-items: center;
+}
+.footer-links{
+    
+}
